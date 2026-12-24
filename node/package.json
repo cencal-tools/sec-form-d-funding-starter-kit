@@ -1,0 +1,16 @@
+{
+  "name": "sec-form-d-funding-starter-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js quickstart for cencal-tools/sec-form-d-funding-signal-monitor on Apify",
+  "scripts": {
+    "start": "node quickstart.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.26.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
