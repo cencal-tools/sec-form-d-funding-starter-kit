@@ -2,6 +2,8 @@
 
 Python and Node.js quickstarts, a daily schedule, webhook alerts, an MCP setup, and n8n + Clay blueprints for the Apify Actor **[SEC Form D Funding Monitor](https://apify.com/cencal-tools/sec-form-d-funding-signal-monitor)** (`cencal-tools/sec-form-d-funding-signal-monitor`).
 
+Walkthrough of the EDGAR daily index, `primary_doc.xml`, and amendment deltas: [Parse Daily SEC EDGAR Form D and Form D/A Startup Funding Filings](https://cencaltools.hashnode.dev/parse-daily-sec-edgar-form-d-and-form-d-a-startup-funding-filings-and-amendment-deltas-without-the-403-404-traps)
+
 The Actor reads official SEC EDGAR Form D and D/A filings and returns **funding signals**:
 
 - `new_raise`: a new Form D by an operating company (pooled funds and SPVs excluded by default)
